@@ -1,12 +1,9 @@
-import { ThreeElements } from '@react-three/fiber';
+import * as THREE from 'three';
 
 declare global {
-  namespace React {
-    namespace JSX {
-      interface IntrinsicElements extends ThreeElements {}
-    }
-  }
   namespace JSX {
-    interface IntrinsicElements extends ThreeElements {}
+    interface IntrinsicElements {
+      [elemName: string]: unknown;
+    }
   }
 }
